@@ -11,6 +11,24 @@ This specification standardizes the requirements for software interfaces and cap
 
 It is expected that the BRS will periodically release a new specification. The determination of a new release will be based on the evaluation of significant changes to its underlying dependencies.
 
+=== Change Log
+
+[width=100%]
+[%header, cols="1,1,4"]
+|===
+| Version | State | Changes
+| v1.0 | Ratified | First ratified version.
+| v1.0.6 | Developed a|
+* Added ACPI trace component support.
+* Added relevant requirements from the RISC-V Server Platform Specification v1.0 as BRS requirements `ACPI_070`, `SBI_080`, `SBI_090`, `USEC_060`, `USEC_070`, and `USEC_080`.
+* Added a UEFI conformance GUID for BRS 1.1.
+* Updated the ACPI implementation guidance with the RIMT reference.
+| v1.0.8 | Stable a|
+* Clarified that the `AML_080` `_GSB` requirement covers RPMI System MSI interrupt controllers.
+* Split `UEFI_050` into requirements for secondary hart state and the timing of firmware hart manipulation.
+* Replaced the external Microsoft UEFI memory mitigation reference with explicit firmware memory protection requirements.
+|===
+
 == Approach to Solutions
 
 The BRS focuses on two solutions in the form of what is deemed a recipe. Each recipe contains the requirements needed to fulfill each solution. The requirements of each recipe will be marked accordingly with a unique identifier. The recipes are BRS-I (Interoperable) and BRS-B (Bespoke).
